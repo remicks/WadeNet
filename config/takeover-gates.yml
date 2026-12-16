@@ -1,0 +1,13 @@
+# Fictional prop data. Nothing reads or executes this file.
+project: WadeNet
+deployment: make-believe
+staging: down
+world_takeover:
+  state: blocked
+  requires:
+    - checksum_valid
+    - patch_smirk_approved
+    - settings_dialog_fits_at_125_percent
+  reboot_humanity: false
+  restart_truck_after_update: false
+  run_without_asking: false
